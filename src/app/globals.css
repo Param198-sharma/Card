@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-sage: #71816A;
+  --color-forest: #344333;
+  --color-ivory: #F5F0E6;
+  --color-gold: #D9C6A5;
+  --color-blush: #E7D8CB;
+  --color-soft-white: #FFFDF8;
+
+  --font-heading: var(--font-cormorant), Georgia, serif;
+  --font-subheading: var(--font-playfair), Georgia, serif;
+  --font-script: var(--font-great-vibes), cursive;
+  --font-sans: var(--font-lato), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #F5F0E6;
+    color: #344333;
+  }
+}
+
+/* Subtle handcrafted paper grain texture */
+.paper-texture {
+  background-image: radial-gradient(rgba(52, 67, 51, 0.035) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.sage-botanical-bg {
+  background-color: #71816A;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(217, 198, 165, 0.12) 0%, transparent 45%),
+    radial-gradient(circle at 80% 80%, rgba(52, 67, 51, 0.28) 0%, transparent 50%);
+}
